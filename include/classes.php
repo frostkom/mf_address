@@ -1197,7 +1197,7 @@ class mf_address
 	{
 		if(IS_ADMINISTRATOR && in_array('profile', get_option_or_default('setting_address_extra_field', [])))
 		{
-			$meta_address_permission = (isset($_POST['meta_address_permission']) ? $_POST['meta_address_permission'] : '');
+			$meta_address_permission = (isset($_POST['meta_address_permission']) ? wp_slash(wp_kses_post(wp_unslash($_POST['meta_address_permission']))) : "");
 
 			if(is_array($meta_address_permission))
 			{
