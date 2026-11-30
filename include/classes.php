@@ -2,32 +2,32 @@
 
 class mf_address
 {
-	var $id = 0;
-	var $type;
-	var $post_type = __CLASS__;
-	var $meta_prefix;
-	var $query_where = "";
-	var $group_id;
-	var $ids;
-	var $is_public;
-	var $result_duplicate;
-	var $public;
-	var $member_id;
-	var $birthdate;
-	var $first_name;
-	var $sur_name;
-	var $address;
-	var $co;
-	var $zipcode;
-	var $city;
-	var $country;
-	var $telno;
-	var $cellno;
-	var $workno;
-	var $email;
-	var $extra;
-	var $arr_columns = array('addressMemberID', 'addressBirthDate', 'addressFirstName', 'addressSurName', 'addressCo', 'addressAddress', 'addressZipCode', 'addressCity', 'addressCountry', 'addressTelNo', 'addressWorkNo', 'addressCellNo', 'addressEmail');
-	var $arr_unique_columns = array('addressBirthDate', 'addressEmail');
+	public $id = 0;
+	public $type;
+	public $post_type = __CLASS__;
+	public $meta_prefix;
+	public $query_where = "";
+	public $group_id;
+	public $ids;
+	public $is_public;
+	public $result_duplicate;
+	public $public;
+	public $member_id;
+	public $birthdate;
+	public $first_name;
+	public $sur_name;
+	public $address;
+	public $co;
+	public $zipcode;
+	public $city;
+	public $country;
+	public $telno;
+	public $cellno;
+	public $workno;
+	public $email;
+	public $extra;
+	public $arr_columns = array('addressMemberID', 'addressBirthDate', 'addressFirstName', 'addressSurName', 'addressCo', 'addressAddress', 'addressZipCode', 'addressCity', 'addressCountry', 'addressTelNo', 'addressWorkNo', 'addressCellNo', 'addressEmail');
+	public $arr_unique_columns = array('addressBirthDate', 'addressEmail');
 
 	function __construct($data = [])
 	{
@@ -2020,7 +2020,7 @@ if(!class_exists('mf_list_table'))
 
 class mf_address_table extends mf_list_table
 {
-	var $query_where = "";
+	public $query_where = "";
 
 	function set_default()
 	{
