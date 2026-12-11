@@ -1133,7 +1133,7 @@ class mf_address
 	function filter_user_profile_fields_admin($out, $user_id, $setting_users_add_profile_fields)
 	{
 		$meta_key = 'profile_country';
-		if(in_array($meta_key, $setting_users_add_profile_fields))
+		if(is_array($setting_users_add_profile_fields) && in_array($meta_key, $setting_users_add_profile_fields))
 		{
 			$meta_text = __("Country", 'lang_address');
 			$meta_value = get_the_author_meta($meta_key, $user_id);
